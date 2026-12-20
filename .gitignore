@@ -1,0 +1,72 @@
+# =========================================================================== #
+#  Python
+# =========================================================================== #
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+wheels/
+.venv/
+venv/
+env/
+ENV/
+
+# =========================================================================== #
+#  Segredos / credenciais — NUNCA versionar a chave de API
+# =========================================================================== #
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# IMPORTANTE: o arquivo `.env.example` É versionado (modelo sem chave real).
+# A regra abaixo garante que ele nunca seja ignorado junto com os demais `.env*`.
+!.env.example
+
+# =========================================================================== #
+#  Dados sensíveis do negócio (extraídos da API do Tiny)
+# =========================================================================== #
+# Contêm catálogo de produtos, pedidos, clientes e detalhes financeiros.
+dados_brutos/
+cache/
+
+# =========================================================================== #
+#  Saídas geradas pelo ETL
+# =========================================================================== #
+resultado.xlsx
+*.xlsx
+
+# =========================================================================== #
+#  Logs
+# =========================================================================== #
+*.log
+logs/
+
+# =========================================================================== #
+#  Testes / cobertura / tipagem
+# =========================================================================== #
+.pytest_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.coverage.*
+
+# =========================================================================== #
+#  Editores / IDE / sistema operacional
+# =========================================================================== #
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db

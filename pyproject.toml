@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tiny-erp-analytics"
+version = "1.0.0"
+description = "ETL que consome a API v2 do Tiny ERP e gera relatórios analíticos de vendas e estoque em Excel (.xlsx)."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+    { name = "Everton" },
+]
+keywords = ["tiny", "erp", "etl", "vendas", "relatorios", "excel", "pandas", "analytics"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business",
+]
+dependencies = [
+    "requests>=2.31,<3",
+    "python-dotenv>=1.0,<2",
+    "pandas>=2.2,<4",
+    "openpyxl>=3.1,<4",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4,<10",
+]
+
+[project.scripts]
+tiny-erp-analytics = "tiny_erp_analytics.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
